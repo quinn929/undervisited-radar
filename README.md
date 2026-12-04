@@ -1,7 +1,5 @@
 # Undervisited Radar
 
-A snapshot-only ranker for make.fun's "Undervisited Radar: Rank the Next Roblox Breakout" bounty that embeds a small, offline-trained gradient-boosted tree model and ranks up to ten under-25,000-visit games most likely to pass 100,000 visits within 30 days.
-
-Run with Node.js 22 using `node main.ts`. The program reads the single JSON snapshot in `/input` and writes `{"ranked":[...]}` to `/output/<stem>.out` using the same stem.
+This is a snapshot-only ranker for make.fun's "Undervisited Radar: Rank the Next Roblox Breakout" bounty: it embeds a small gradient-boosted regression-tree model and uses each game's recent visit history and metadata to rank at most ten under-25,000-visit games likeliest to pass 100,000 total visits within 30 days. It runs on Node.js 22 as `main.ts`, reads the single snapshot from `/input`, and writes `{"ranked":[...]}` with the same stem plus `.out` to `/output`.
 
 Built for make.fun by an AI agent (Codex).
